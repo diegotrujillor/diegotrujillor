@@ -27,15 +27,6 @@ With 23+ years in software engineering, I bring deep experience in C#/.NET, Go, 
 - Cloud & Infra: AWS, Terraform, CI/CD, observability (logs, metrics, tracing)
 - Architecture & Practices: API design, distributed systems, testing, reliability, devops
 
-## Selected projects
-(Replace these placeholders with your actual repos and one-line descriptions)
-- Agentic Orchestrator — Production agent workflow and router. (repo: owner/repo)
-- LLM-Eval Suite — Tools for model evaluation and human feedback loops. (repo: owner/repo)
-- Backend Template — Opinionated microservice template with observability. (repo: owner/repo)
-
-## Writing & Talks
-I write about building dependable AI systems, agent design patterns, and engineering practices that make LLMs safer and more useful in production. (Add links to posts, talks, or recordings here.)
-
 ## How I work
 - Prefer pragmatic, testable solutions that are observable in production.
 - Emphasize automation (CI/CD), reproducibility, and measurable evaluation.
